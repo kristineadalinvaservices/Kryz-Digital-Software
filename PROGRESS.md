@@ -33,3 +33,4 @@ GlowKit needs from the owner: deploy approval; dedicated GlowKit icon artwork (o
 - 2026-11-25: Phases 1 to 9 implemented; all automated suites green.
 - 2026-11-25: Official logo pack and Brand Guidelines v2 integrated: logo in all locations, official extension icons, v2 colours, bundled Manrope/Instrument Serif/Inter, pill buttons, 22 px cards, dashes removed from UI copy. 58 unit, 29 e2e, 19 security, 27 contrast checks pass.
 - 2026-11-29: GlowKit PWA MVP built in apps/glowkit; 10 unit, 20 e2e, 11 release checks pass; extension suites still green.
+- 2026-11-29: Decision: GlowKit free now, paid extras later (core stays free). Seam in apps/glowkit/src/lib/plan.ts, switched off; plan in roadmap doc.

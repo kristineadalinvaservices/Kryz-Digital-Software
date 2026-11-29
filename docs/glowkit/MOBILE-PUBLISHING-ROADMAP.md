@@ -51,5 +51,26 @@ Steps (about one working day):
 - [ ] Manual test on at least one real Android and one real iPhone
 - [ ] Version number and changelog updated; `npm run glowkit:check` and `npm run glowkit:test:e2e` green
 
+## Free now, paid later
+Decision (2026-11-29): GlowKit launches free. A paid tier comes later, after approval.
+
+**Model I recommend: free core, paid extras ("GlowKit Plus").**
+- Everything in the app today stays free forever. Taking away features people already use breaks trust and invites bad reviews.
+- Plus adds new extras only, for example progress photos, longer history charts, barcode scan, extra themes, multiple profiles, home screen widgets. Candidate list: `apps/glowkit/src/lib/plan.ts`.
+- Privacy controls (export, delete) are never paid.
+- Wording: say "free" for the core app, never "free forever" for everything.
+
+**How to charge without breaking the no account, no tracking promise:**
+| Route | How | Fee (confirm when enrolling) | Fits the privacy promise? |
+|---|---|---|---|
+| App stores (recommended) | Google Play Billing and Apple In App Purchase inside the Phase 2 native apps | 15% on the first 1M USD a year via Google's reduced rate and Apple's Small Business Program; 30% above that | Yes. The store handles payment and identity; GlowKit needs no account of its own |
+| Web app | Payment link plus license key, or accounts | Card processor fees, roughly 3% plus a small fixed fee | Weaker. Checking a license needs a network request or an account; skip for now |
+
+So the web app stays free and the store apps sell Plus. Apple and Google require their own billing for digital extras sold inside the app, so plan for that rather than a website checkout. The rules on linking out to web payments are changing by country: check current rules before deciding.
+
+**Before turning paid on:** price and one time vs subscription decision; Terms of Use with purchase and refund terms (and auto renew disclosures if subscription); updated privacy policy, Data safety form and App Privacy label if any purchase data is processed; Restore Purchases button (Apple requires it); tax and banking set up in both consoles; flip `PAID_TIER_ENABLED` in `plan.ts` and gate only the new extras.
+
+**Pricing:** not set. Keep it out of public copy until you decide.
+
 ## Running costs
 Hosting 0 (GitHub Pages). No servers, no paid APIs, no analytics subscriptions. Only recurring cost if you go native: Apple 99 USD per year. Google 25 USD one time.

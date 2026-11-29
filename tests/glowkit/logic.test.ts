@@ -92,3 +92,11 @@ describe('import validation', () => {
     expect((s as unknown as Record<string, unknown>).polluted).toBeUndefined();
   });
 });
+
+import { FREE_FEATURES, hasFeature } from '../../apps/glowkit/src/lib/plan';
+describe('plans', () => {
+  it('every core feature is free and no paid extra is active yet', () => {
+    for (const f of FREE_FEATURES) expect(hasFeature(f)).toBe(true);
+    expect(hasFeature('progressPhotos', 'plus')).toBe(false);
+  });
+});

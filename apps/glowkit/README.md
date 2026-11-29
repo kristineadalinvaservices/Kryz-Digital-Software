@@ -37,6 +37,7 @@ Builds: `apps/glowkit/dist` = public production build. `apps/glowkit/dist-previe
 - Hosting target = GitHub Pages, free because this repo is public. Workflow `.github/workflows/glowkit-pages.yml` runs only when you press Run workflow and type DEPLOY. Netlify free (`apps/glowkit/netlify.toml`) is a ready alternative.
 - The repo is public, so the unverified Learn draft text is readable in source code (not in the app). Move it to a private place before launch if that matters to you.
 - Capacitor app id `com.kryzdigital.glowkit` (placeholder until the owner confirms the domain/company name).
+- Free now, paid later: all current features are free and stay free; future paid extras plug in at `src/lib/plan.ts` (switched off, no purchase code). Plan: roadmap doc, "Free now, paid later".
 - Example routines on first run are generic and editable; no skincare advice.
 
 ## Privacy and security
