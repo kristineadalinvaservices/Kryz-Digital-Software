@@ -35,3 +35,4 @@ GlowKit needs from the owner: deploy approval; dedicated GlowKit icon artwork (o
 - 2026-11-29: GlowKit PWA MVP built in apps/glowkit; 10 unit, 20 e2e, 11 release checks pass; extension suites still green.
 - 2026-11-29: Decision: GlowKit free now, paid extras later (core stays free). Seam in apps/glowkit/src/lib/plan.ts, switched off; plan in roadmap doc.
 - 2026-11-29: Owner approved publishing. GlowKit live on Netlify free (glowkit-kryz). Live checks: install files, service worker, offline reload, Learn drafts hidden. GHL to be used for marketing only (link to the app).
+- 2026-11-29: GlowKit moved to its own private repo kristineadalinvaservices/glowkit (standalone build, CI). apps/glowkit here is frozen.

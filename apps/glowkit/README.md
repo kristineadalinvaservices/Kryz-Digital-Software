@@ -1,5 +1,7 @@
 # GlowKit by Kryz
 
+> **Moved (2026-11-29):** GlowKit now lives in its own private repository, `kristineadalinvaservices/glowkit`. This copy is frozen; make all changes there.
+
 Mobile first, installable web app (PWA) for skincare and self care: routines, product shelf, skin journal. Local first, no account, no tracking, works offline. Built so it can later be wrapped with Capacitor for Google Play and the App Store without a rewrite.
 
 Status: **MVP 0.1.0, live at https://glowkit-kryz.netlify.app (Netlify free plan, deployed 2026-11-29 with owner approval).**
