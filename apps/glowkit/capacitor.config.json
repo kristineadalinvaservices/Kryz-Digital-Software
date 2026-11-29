@@ -1,0 +1,12 @@
+{
+  "appId": "com.kryzdigital.glowkit",
+  "appName": "GlowKit",
+  "webDir": "dist",
+  "backgroundColor": "#141012",
+  "android": { "allowMixedContent": false },
+  "ios": { "contentInset": "never", "backgroundColor": "#141012" },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 800, "backgroundColor": "#141012", "showSpinner": false },
+    "LocalNotifications": { "iconColor": "#FF3D9A" }
+  }
+}

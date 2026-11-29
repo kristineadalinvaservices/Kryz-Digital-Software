@@ -14,7 +14,15 @@
     "test:e2e": "npm run build:e2e && node tests/e2e/run.mjs",
     "audit:security": "node scripts/security-scan.mjs && node scripts/contrast.mjs",
     "package": "npm run build && npm run audit:security && node scripts/package.mjs",
-    "check": "npm run typecheck && npm test && npm run build && npm run audit:security"
+    "check": "npm run typecheck && npm test && npm run build && npm run audit:security",
+    "glowkit:dev": "vite --config apps/glowkit/vite.config.ts",
+    "glowkit:build": "vite build --config apps/glowkit/vite.config.ts",
+    "glowkit:build:preview": "VITE_INCLUDE_UNVERIFIED=true GLOWKIT_OUT_DIR=apps/glowkit/dist-preview vite build --config apps/glowkit/vite.config.ts",
+    "glowkit:preview": "vite preview --config apps/glowkit/vite.config.ts --host",
+    "glowkit:typecheck": "tsc --noEmit -p apps/glowkit/tsconfig.json",
+    "glowkit:test": "vitest run --config apps/glowkit/vitest.config.ts",
+    "glowkit:test:e2e": "npm run glowkit:build && node tests/glowkit/e2e.mjs",
+    "glowkit:check": "npm run glowkit:typecheck && npm run glowkit:test && npm run glowkit:build && npm run glowkit:build:preview && node scripts/glowkit-check.mjs"
   },
   "dependencies": {
     "@fontsource/instrument-serif": "5.3.0",

@@ -2,7 +2,18 @@
 
 All notable changes. Format: Keep a Changelog; versions follow SemVer.
 
-## [0.1.0] (pre-release, not published)
+## GlowKit [0.1.0] (2026-11-29, MVP, not deployed)
+### Added
+- New product `apps/glowkit`: installable, offline, mobile first PWA for skincare and self care. Eight modules: Today, Routines, Shelf, Journal, Insights, Reminders, Learn, Settings and privacy.
+- Bottom tab bar, swipe between tabs, swipe to delete, bottom sheets, undo toasts, Light / Dark (Kryz Signature) / Match device themes.
+- IndexedDB storage with persistence request, validated backup export and import, delete all data.
+- Service worker generated at build with versioned precache; manifest with official icon, maskable icon, shortcuts; iOS launch screens.
+- Opt in notifications (permission only on tap); Capacitor config and platform seam for future native builds.
+- Unverified Learn drafts only in the internal preview build; release gate `scripts/glowkit-check.mjs` blocks them from production.
+- Tests: 10 unit, 20 phone sized end to end, 11 release checks. Manual GitHub Pages deploy workflow (runs only on owner trigger).
+- Docs: `apps/glowkit/README.md`, `docs/glowkit/MOBILE-PUBLISHING-ROADMAP.md`, `docs/glowkit/PRIVACY-POLICY-DRAFT.md` (needs legal review).
+
+## Kryz Quick Reply [0.1.0] (pre-release, not published)
 ### Brand (2026-11-25)
 - Official Kryz logo integrated (onboarding, popup, sidebar, About, empty states) and official extension icons 16/32/48/128.
 - Colours, radii and glow updated to Brand Guidelines v2; Light theme uses Warm White instead of pure white.

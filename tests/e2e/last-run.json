@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-25T22:25:29.665Z",
+  "date": "2026-11-29T00:21:40.557Z",
   "chromium": "chromium",
   "passed": 29,
   "failed": 0,
@@ -7,59 +7,59 @@
     {
       "name": "Onboarding opens automatically on install",
       "status": "pass",
-      "ms": 169
+      "ms": 264
     },
     {
       "name": "Consent checkboxes are not preselected and gate \"Get started\"",
       "status": "pass",
-      "ms": 149
+      "ms": 184
     },
     {
       "name": "Accepting records policy versions + dates and adds optional starter templates",
       "status": "pass",
-      "ms": 187,
+      "ms": 270,
       "note": "13 templates; privacy 2026-11-25-draft"
     },
     {
       "name": "Legal documents render from bundled drafts",
       "status": "pass",
-      "ms": 272
+      "ms": 234
     },
     {
       "name": "Create templates (with and without variables)",
       "status": "pass",
-      "ms": 346
+      "ms": 284
     },
     {
       "name": "Duplicate shortcuts are detected in the editor",
       "status": "pass",
-      "ms": 41
+      "ms": 36
     },
     {
       "name": "Search filters the template list",
       "status": "pass",
-      "ms": 40
+      "ms": 43
     },
     {
       "name": "Theme: Light → Kryz Signature applies instantly and persists without flash",
       "status": "pass",
-      "ms": 598
+      "ms": 565
     },
     {
       "name": "System theme follows OS dark mode → Kryz Signature",
       "status": "pass",
-      "ms": 91
+      "ms": 69
     },
     {
       "name": "Enable shortcuts for the test site (registers expander only there)",
       "status": "pass",
-      "ms": 93,
-      "note": "http://localhost:41191/*"
+      "ms": 94,
+      "note": "http://localhost:43695/*"
     },
     {
       "name": "Expander: /plain + Tab expands in a textarea",
       "status": "pass",
-      "ms": 339
+      "ms": 309
     },
     {
       "name": "Expander: undo (Ctrl+Z) restores the typed shortcut",
@@ -70,81 +70,81 @@
     {
       "name": "Expander: variables open a personalization panel; inserted text is correct",
       "status": "pass",
-      "ms": 423
+      "ms": 422
     },
     {
       "name": "Expander: contenteditable editor",
       "status": "pass",
-      "ms": 216
+      "ms": 212
     },
     {
       "name": "Expander: Escape dismisses; Tab then behaves normally",
       "status": "pass",
-      "ms": 204
+      "ms": 206
     },
     {
       "name": "Expander never operates in password field",
       "status": "pass",
-      "ms": 199
+      "ms": 202
     },
     {
       "name": "Expander never operates in username in sign-in form",
       "status": "pass",
-      "ms": 201
+      "ms": 197
     },
     {
       "name": "Expander never operates in payment card field",
       "status": "pass",
-      "ms": 205
+      "ms": 208
     },
     {
       "name": "Expander never operates in one-time code field",
       "status": "pass",
-      "ms": 196
+      "ms": 199
     },
     {
       "name": "Usage is recorded locally and shown in Analytics",
       "status": "pass",
-      "ms": 103,
+      "ms": 96,
       "note": "3 uses recorded"
     },
     {
       "name": "Popup lists templates and inserts into the focused page field",
       "status": "pass",
-      "ms": 5309,
+      "ms": 5278,
       "note": "openPopup unavailable in headless; popup page opened in a background tab, Insert used on the active test tab"
     },
     {
       "name": "Import rejects malicious content safely (prototype pollution, oversized, wrong format)",
       "status": "pass",
-      "ms": 1581
+      "ms": 1548
     },
     {
       "name": "Export library produces a valid file",
       "status": "pass",
-      "ms": 931,
+      "ms": 1463,
       "note": "16 templates exported"
     },
     {
       "name": "Data persists after browser restart",
       "status": "pass",
-      "ms": 576,
+      "ms": 556,
       "note": "16 templates after restart"
     },
     {
       "name": "Privacy Center shows verified status and site access",
       "status": "pass",
-      "ms": 181
+      "ms": 190
     },
     {
       "name": "Removing a site disables expansion there immediately",
       "status": "pass",
-      "ms": 2527
+      "ms": 479
     },
     {
       "name": "Delete all data requires typed confirmation and erases everything",
       "status": "pass",
-      "ms": 3578
+      "ms": 3576
     },
     {
       "name": "Extension pages produced no CSP violations",
