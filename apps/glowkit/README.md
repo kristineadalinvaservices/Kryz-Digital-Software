@@ -2,7 +2,7 @@
 
 Mobile first, installable web app (PWA) for skincare and self care: routines, product shelf, skin journal. Local first, no account, no tracking, works offline. Built so it can later be wrapped with Capacitor for Google Play and the App Store without a rewrite.
 
-Status: **MVP 0.1.0, ready for owner review. Not deployed.**
+Status: **MVP 0.1.0, live at https://glowkit-kryz.netlify.app (Netlify free plan, deployed 2026-11-29 with owner approval).**
 
 ## The eight modules
 | # | Module | What it does | Where |
@@ -34,7 +34,8 @@ Builds: `apps/glowkit/dist` = public production build. `apps/glowkit/dist-previe
 - Lives in this repo at `apps/glowkit`, reusing the Kryz tokens (`src/ui/theme/tokens.css`), fonts and icon style from Kryz Quick Reply.
 - App icon = official Kryz website icon, resized only. A dedicated GlowKit icon needs owner supplied artwork (logo rules forbid drawing one).
 - Storage = IndexedDB, one record. Small and fast; swappable for Capacitor storage in `src/lib/db.ts`.
-- Hosting target = GitHub Pages, free because this repo is public. Workflow `.github/workflows/glowkit-pages.yml` runs only when you press Run workflow and type DEPLOY. Netlify free (`apps/glowkit/netlify.toml`) is a ready alternative.
+- Hosting = Netlify free plan, site `glowkit-kryz` in the owner's existing Netlify team (owner chose Netlify for the app and GoHighLevel for marketing). Only the checked `apps/glowkit/dist` build plus `netlify.toml` headers is uploaded, never the repo. Production is public; Netlify preview deploys stay behind team login. GitHub Pages workflow kept as a manual backup.
+- To update the live site: `npm run glowkit:check && npm run glowkit:test:e2e`, then upload `apps/glowkit/dist` with the Netlify deploy tool (owner approval each release).
 - The repo is public, so the unverified Learn draft text is readable in source code (not in the app). Move it to a private place before launch if that matters to you.
 - Capacitor app id `com.kryzdigital.glowkit` (placeholder until the owner confirms the domain/company name).
 - Free now, paid later: all current features are free and stay free; future paid extras plug in at `src/lib/plan.ts` (switched off, no purchase code). Plan: roadmap doc, "Free now, paid later".

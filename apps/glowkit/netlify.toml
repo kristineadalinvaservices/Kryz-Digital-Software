@@ -1,4 +1,4 @@
-# Free static hosting config (Netlify free plan). Not deployed. Deploy only after owner approval.
+# Netlify free plan, site glowkit-kryz (live). Every new deploy needs owner approval.
 # Site settings: base directory = repo root, build command and publish dir below.
 [build]
   base = "."

@@ -2,7 +2,7 @@
 
 All notable changes. Format: Keep a Changelog; versions follow SemVer.
 
-## GlowKit [0.1.0] (2026-11-29, MVP, not deployed)
+## GlowKit [0.1.0] (2026-11-29, MVP, live at https://glowkit-kryz.netlify.app)
 ### Added
 - New product `apps/glowkit`: installable, offline, mobile first PWA for skincare and self care. Eight modules: Today, Routines, Shelf, Journal, Insights, Reminders, Learn, Settings and privacy.
 - Bottom tab bar, swipe between tabs, swipe to delete, bottom sheets, undo toasts, Light / Dark (Kryz Signature) / Match device themes.

@@ -17,7 +17,7 @@ Last updated: 2026-11-25 · Version 0.1.0 · Status: **MVP feature-complete, NOT
 ## GlowKit (apps/glowkit), added 2026-11-29
 | Phase | Status | Summary | How to test |
 |---|---|---|---|
-| G1 Installable PWA MVP | Done, awaiting owner review | 8 modules, offline, install, themes, notifications opt in, backup, Capacitor ready | `npm run glowkit:check && npm run glowkit:test:e2e` |
+| G1 Installable PWA MVP | Done, live at https://glowkit-kryz.netlify.app | 8 modules, offline, install, themes, notifications opt in, backup, Capacitor ready | `npm run glowkit:check && npm run glowkit:test:e2e` |
 | G2 Capacitor native wrap | Not started | See docs/glowkit/MOBILE-PUBLISHING-ROADMAP.md | |
 | G3/G4 Store submissions | Not started, needs approval and fees | Google Play 25 USD once, Apple 99 USD per year | |
 
@@ -34,3 +34,4 @@ GlowKit needs from the owner: deploy approval; dedicated GlowKit icon artwork (o
 - 2026-11-25: Official logo pack and Brand Guidelines v2 integrated: logo in all locations, official extension icons, v2 colours, bundled Manrope/Instrument Serif/Inter, pill buttons, 22 px cards, dashes removed from UI copy. 58 unit, 29 e2e, 19 security, 27 contrast checks pass.
 - 2026-11-29: GlowKit PWA MVP built in apps/glowkit; 10 unit, 20 e2e, 11 release checks pass; extension suites still green.
 - 2026-11-29: Decision: GlowKit free now, paid extras later (core stays free). Seam in apps/glowkit/src/lib/plan.ts, switched off; plan in roadmap doc.
+- 2026-11-29: Owner approved publishing. GlowKit live on Netlify free (glowkit-kryz). Live checks: install files, service worker, offline reload, Learn drafts hidden. GHL to be used for marketing only (link to the app).
