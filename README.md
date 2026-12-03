@@ -46,3 +46,8 @@ Logo, icons, colours and fonts follow **Kryz Brand Guidelines v2** (files in `br
 ## Documentation
 
 PRD.md · ARCHITECTURE.md · BRAND.md · PROGRESS.md · CHANGELOG.md · TESTING.md · ROADMAP.md · SECURITY.md · PRIVACY.md · PERMISSIONS.md · THREAT-MODEL.md · DATA-FLOW.md · SECURITY-TESTING.md · TERMS.md · DATA-RETENTION.md · INCIDENT-RESPONSE.md · RELEASE-CHECKLIST.md · docs/MAINTENANCE.md · docs/RELEASE-READINESS.md · docs/store/ · docs/legal/
+
+
+## Other projects in this repository
+
+- `mvrx-portal/`: MVRX Labs Operations Portal, a separate Next.js and Supabase web app. See `mvrx-portal/README.md`.

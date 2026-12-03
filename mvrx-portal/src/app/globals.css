@@ -1,0 +1,62 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/space-grotesk";
+
+/* MVRX Labs provisional tokens: near-black, off-white, electric blue. Edit here to rebrand. */
+@theme {
+  --color-ink: #0a0b0e;
+  --color-surface: #111318;
+  --color-surface-2: #171a21;
+  --color-surface-3: #1f232c;
+  --color-line: #2a2f3a;
+  --color-text: #f2f0ea;
+  --color-muted: #a6aab4;
+  --color-faint: #7d828d;
+  --color-accent: #2f66f5;
+  --color-accent-hover: #4778ff;
+  --color-accent-text: #8fb0ff;
+  --color-accent-soft: #14213f;
+  --color-ok: #4ad295;
+  --color-warn: #f5b544;
+  --color-danger: #ff7a7a;
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk Variable", "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --radius-card: 14px;
+  --shadow-card: 0 1px 0 0 rgb(255 255 255 / 0.04) inset, 0 8px 24px -12px rgb(0 0 0 / 0.6);
+  --shadow-lift: 0 1px 0 0 rgb(255 255 255 / 0.06) inset, 0 18px 40px -18px rgb(0 0 0 / 0.75), 0 0 0 1px rgb(47 102 245 / 0.25);
+}
+
+:root { color-scheme: dark; }
+html, body { background: var(--color-ink); color: var(--color-text); }
+body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+
+:focus-visible { outline: 2px solid var(--color-accent-text); outline-offset: 2px; border-radius: 6px; }
+
+.card {
+  background: linear-gradient(180deg, var(--color-surface-2), var(--color-surface));
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease;
+}
+.card-hover:hover { transform: translateY(-2px); box-shadow: var(--shadow-lift); border-color: #34405a; }
+
+.field {
+  width: 100%; background: var(--color-ink); border: 1px solid var(--color-line); border-radius: 10px;
+  padding: 0.55rem 0.75rem; color: var(--color-text); font-size: 0.925rem;
+  transition: border-color 120ms ease;
+}
+.field:focus { border-color: var(--color-accent); outline: none; box-shadow: 0 0 0 3px rgb(47 102 245 / 0.25); }
+.field::placeholder { color: var(--color-faint); }
+select.field { appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--color-muted) 50%), linear-gradient(135deg, var(--color-muted) 50%, transparent 50%); background-position: calc(100% - 16px) 55%, calc(100% - 11px) 55%; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 2rem; }
+
+.fade-in { animation: fade-in 220ms ease both; }
+@keyframes fade-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+
+dialog::backdrop { background: rgb(5 6 8 / 0.7); backdrop-filter: blur(3px); }
+dialog[open] { animation: fade-in 180ms ease both; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  .card-hover:hover { transform: none; }
+}
